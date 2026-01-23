@@ -33,7 +33,7 @@ import {
   SimpleTransaction,
   generateTransactionPayload,
   InputViewFunctionJsonData,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 
 // Default to devnet, but allow for overriding
 const APTOS_NETWORK: Network = NetworkToNetworkName[process.env.APTOS_NETWORK] || Network.DEVNET;

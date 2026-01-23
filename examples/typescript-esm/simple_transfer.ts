@@ -14,7 +14,7 @@ import {
   Network,
   NetworkToNetworkName,
   parseTypeTag,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 
 // TODO: There currently isn't a way to use the APTOS_COIN in the COIN_STORE due to a regex
 const APTOS_COIN = "0x1::aptos_coin::AptosCoin";

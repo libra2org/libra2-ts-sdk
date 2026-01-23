@@ -14,7 +14,7 @@ import {
   Network,
   NetworkToNetworkName,
   InputViewFunctionJsonData,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 import dotenv from "dotenv";
 dotenv.config();
 

@@ -15,7 +15,7 @@ import {
   Serializer,
   sleep,
   U64,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 import { compilePackage, getPackageBytesToPublish } from "./utils";
 
 const ALICE_INITIAL_BALANCE = 100_000_000;

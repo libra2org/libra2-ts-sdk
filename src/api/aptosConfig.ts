@@ -30,7 +30,7 @@ import { AptosApiType, DEFAULT_MAX_GAS_AMOUNT, DEFAULT_TXN_EXP_SEC_FROM_NOW } fr
  *
  * @example
  * ```typescript
- * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+ * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
  *
  * async function runExample() {
  *     // Create a configuration for connecting to the Aptos testnet
@@ -143,7 +143,7 @@ export class AptosConfig {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * async function runExample() {
    *     // Create a new Aptos client with default settings
@@ -194,7 +194,7 @@ export class AptosConfig {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network, AptosApiType } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network, AptosApiType } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -250,7 +250,7 @@ export class AptosConfig {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -279,7 +279,7 @@ export class AptosConfig {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);

@@ -27,7 +27,7 @@ import { AccountAbstraction } from "./account/abstraction";
  *
  * @example
  * ```typescript
- * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+ * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
  *
  * async function runExample() {
  *     // Create a configuration for connecting to the Aptos testnet
@@ -77,7 +77,7 @@ export class Aptos {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * async function runExample() {
    *     // Create a new Aptos client with default settings

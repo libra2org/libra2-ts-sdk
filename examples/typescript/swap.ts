@@ -22,7 +22,7 @@ import {
   InputViewFunctionData,
   Network,
   NetworkToNetworkName,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 import { createInterface } from "readline";
 // Default to devnet, but allow for overriding
 const APTOS_NETWORK: Network = NetworkToNetworkName[process.env.APTOS_NETWORK ?? Network.DEVNET];
@@ -159,7 +159,7 @@ const createFungibleAsset = async (aptos: Aptos, admin: Account): Promise<void> 
   await new Promise<void>((resolve) => {
     readline.question(
       "Follow the steps to publish the Dog and Cat Coin module with Admin's address, and press enter. \n" +
-        "1. cd to /libra2-ts-sdk/examples/typescript/move/facoin folder \n" +
+        "1. cd to ~/libra2-ts-sdk/examples/typescript/move/facoin folder \n" +
         "2. run 'libra2 move publish --named-address FACoin=[admin] --profile=[admin] \n" +
         "   Note: [admin] is the same profile you used to publish your 'swap' package",
       () => {

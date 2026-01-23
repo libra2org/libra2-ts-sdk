@@ -18,7 +18,7 @@ import {
   CKDPriv,
   Serializer,
   Deserializer,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 
 export { RistrettoPoint } from "@noble/curves/ed25519";
 export type RistPoint = InstanceType<typeof RistrettoPoint>;

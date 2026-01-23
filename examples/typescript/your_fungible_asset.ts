@@ -11,7 +11,7 @@ import {
   InputViewFunctionData,
   Network,
   NetworkToNetworkName,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 import { compilePackage, getPackageBytesToPublish } from "./utils";
 
 /**

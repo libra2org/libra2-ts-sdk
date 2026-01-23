@@ -2,7 +2,7 @@
 // Copyright © Libra2 Research
 // SPDX-License-Identifier: Apache-2.0
 
-import { Account, AccountAddressInput, AnyNumber } from "@libra2org/ts-sdk";
+import { Account, AccountAddressInput, AnyNumber } from "libra2-ts-sdk";
 import { TwistedEd25519PrivateKey } from "../../src";
 import {
   getTestAccount,

@@ -27,7 +27,7 @@ import {
   NetworkToNetworkName,
   UserTransactionResponse,
   TransactionWorkerEventsEnum,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 
 const APTOS_NETWORK: Network = NetworkToNetworkName[process.env.APTOS_NETWORK ?? Network.DEVNET];
 

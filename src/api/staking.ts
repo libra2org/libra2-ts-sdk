@@ -28,7 +28,7 @@ export class Staking {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * async function runExample() {
    *     // Create a configuration for the Aptos client
@@ -55,7 +55,7 @@ export class Staking {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -91,7 +91,7 @@ export class Staking {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -128,7 +128,7 @@ export class Staking {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);

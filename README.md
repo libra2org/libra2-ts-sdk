@@ -3,15 +3,15 @@
 ![License][github-license]
 [![Discord][discord-image]][discord-url]
 [![NPM Package Version][npm-image-version]][npm-url]
-![Node Version](https://img.shields.io/node/v/%40libra2org%2Fts-sdk)
-![NPM bundle size](https://img.shields.io/bundlephobia/min/%40libra2org/ts-sdk)
+![Node Version](https://img.shields.io/node/v/libra2-ts-sdk)
+![NPM bundle size](https://img.shields.io/bundlephobia/min/libra2-ts-sdk)
 [![NPM Package Downloads][npm-image-downloads]][npm-url]
 
-The [TypeScript SDK](https://www.npmjs.com/package/@libra2org/ts-sdk) allows you to connect, explore, and interact with the Libra2 blockchain. You can use it to request data, send transactions, set up test environments, and more!
+The [TypeScript SDK](https://www.npmjs.com/package/libra2-ts-sdk) allows you to connect, explore, and interact with the Libra2 blockchain. You can use it to request data, send transactions, set up test environments, and more!
 
 ## Learn How To Use The TypeScript SDK
-### [Quickstart](https://libra2.org/en/build/sdks/ts-sdk/quickstart)
-### [Tutorials](https://libra2.org/en/build/sdks/ts-sdk)
+### [Quickstart](https://libra2.org/en/build/sdks/libra2-ts-sdk/quickstart)
+### [Tutorials](https://libra2.org/en/build/sdks/libra2-ts-sdk)
 ### [Examples](./examples/README.md)
 ### [Reference Docs (For looking up specific functions)](https://libra2org.github.io/libra2-ts-sdk/)
 
@@ -22,7 +22,7 @@ The [TypeScript SDK](https://www.npmjs.com/package/@libra2org/ts-sdk) allows you
 Install with your favorite package manager such as npm, yarn, or pnpm:
 
 ```bash
-pnpm install @libra2org/ts-sdk
+pnpm install libra2-ts-sdk
 ```
 
 ### For use in a browser (<= version 1.9.1 only)
@@ -30,7 +30,7 @@ pnpm install @libra2org/ts-sdk
 You can add the SDK to your web application using a script tag:
 
 ```html
-<script src="https://unpkg.com/@libra2org/ts-sdk/dist/browser/index.global.js"></script>
+<script src="https://unpkg.com/libra2-ts-sdk/dist/browser/index.global.js"></script>
 ```
 
 Then, the SDK can be accessed through `window.libra2SDK`.
@@ -40,7 +40,7 @@ Then, the SDK can be accessed through `window.libra2SDK`.
 Create a `Libra2` client in order to access the SDK's functionality.
 
 ```ts
-import { Libra2, Libra2Config, Network } from "@libra2org/ts-sdk"
+import { Libra2, Libra2Config, Network } from "libra2-ts-sdk"
 
 // You can use Libra2Config to choose which network to connect to
 const config = new Libra2Config({ network: Network.TESTNET });
@@ -48,7 +48,7 @@ const config = new Libra2Config({ network: Network.TESTNET });
 const aptos = new Libra2(config);
 ```
 
-### Reading Data From Onchain ([Guide](https://libra2.org/en/build/sdks/ts-sdk/fetch-data-via-sdk))
+### Reading Data From Onchain ([Guide](https://libra2.org/en/build/sdks/libra2-ts-sdk/fetch-data-via-sdk))
 
 ---
 
@@ -116,14 +116,14 @@ const mnemonic = "various float stumble...";
 const account = Account.fromDerivationPath({ path, mnemonic });
 ```
 
-### Submit transaction ([Tutorial](https://libra2.org/en/build/sdks/ts-sdk/building-transactions))
+### Submit transaction ([Tutorial](https://libra2.org/en/build/sdks/libra2-ts-sdk/building-transactions))
 
 ---
 
 ```ts
 /**
  * This example shows how to use the Libra2 SDK to send a transaction.
- * Don't forget to install @libra2org/ts-sdk before running this example!
+ * Don't forget to install libra2-ts-sdk before running this example!
  */
  
 import {
@@ -131,7 +131,7 @@ import {
     Libra2,
     Libra2Config,
     Network,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
  
 async function example() {
     console.log("This example will create two accounts (Alice and Bob) and send a transaction transferring APT to Bob's account.");
@@ -209,7 +209,7 @@ example();
 If you see an import error when you do this:
 
 ```typescript
-import { Libra2, Libra2Config, Network } from "@libra2org/ts-sdk";
+import { Libra2, Libra2Config, Network } from "libra2-ts-sdk";
 ```
 
 It could be that your `tsconfig.json` is not using `node`. Make sure your `moduleResolution` in the `tsconfig.json` is set to `node` instead of `bundler`.
@@ -227,10 +227,10 @@ To run a unit test in this repo, for example, the keyless end-to-end unit test i
 pnpm jest keyless.test.ts
 ```
 
-[npm-image-version]: https://img.shields.io/npm/v/%40libra2org%2Fts-sdk.svg
-[npm-image-downloads]: https://img.shields.io/npm/dm/%40libra2org%2Fts-sdk.svg
-[npm-url]: https://npmjs.org/package/@libra2org/ts-sdk
-[experimental-url]: https://www.npmjs.com/package/@libra2org/ts-sdk/v/experimental
+[npm-image-version]: https://img.shields.io/npm/v/libra2-ts-sdk.svg
+[npm-image-downloads]: https://img.shields.io/npm/dm/libra2-ts-sdk.svg
+[npm-url]: https://npmjs.org/package/libra2-ts-sdk
+[experimental-url]: https://www.npmjs.com/package/libra2-ts-sdk/v/experimental
 [discord-image]: https://img.shields.io/discord/945856774056083548?label=Discord&logo=discord&style=flat
 [discord-url]: https://discord.gg/libra2
 [github-license]: https://img.shields.io/github/license/libra2org/libra2-ts-sdk

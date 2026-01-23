@@ -7,7 +7,7 @@ import {
     Network,
     NetworkToNetworkName,
     SimpleTransaction,
-} from '@libra2org/ts-sdk';
+} from 'libra2-ts-sdk';
 
 const app = express();
 app.use(express.json());
