@@ -1,4 +1,4 @@
-import { AnyNumber } from "@libra2org/ts-sdk";
+import { AnyNumber } from "libra2-ts-sdk";
 
 /**
  * Number of chunks for confidential balance

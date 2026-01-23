@@ -8,7 +8,7 @@ import {
   Ed25519Account,
   Network,
   NetworkToNetworkName,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 
 const WIDTH = 16;
 

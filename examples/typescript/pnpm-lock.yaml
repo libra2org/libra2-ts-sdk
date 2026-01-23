@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 dependencies:
-  '@libra2org/ts-sdk':
+  libra2-ts-sdk:
     specifier: link:../..
     version: link:../..
   '@noble/curves':

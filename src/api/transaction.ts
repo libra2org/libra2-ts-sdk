@@ -55,7 +55,7 @@ import { rotateAuthKey, rotateAuthKeyUnverified } from "../internal/account";
  * This class is used as part of the Aptos object, so should be called like so:
  * @example
  * ```typescript
- * import { Account, Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+ * import { Account, Aptos, AptosConfig, Network } from "libra2-ts-sdk";
  *
  * const APTOS_COIN = "0x1::aptos_coin::AptosCoin";
  * const COIN_STORE = `0x1::coin::CoinStore<${APTOS_COIN}>`;
@@ -151,7 +151,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * async function runExample() {
    *     // Create a new Aptos client instance
@@ -185,7 +185,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -222,7 +222,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -252,7 +252,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -284,7 +284,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -328,7 +328,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -369,7 +369,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET }); // Specify your network
    * const aptos = new Aptos(config);
@@ -398,7 +398,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -443,7 +443,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -569,7 +569,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -614,7 +614,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -664,7 +664,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network, Account } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network, Account } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -711,7 +711,7 @@ export class Transaction {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);

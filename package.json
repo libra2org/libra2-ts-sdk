@@ -1,5 +1,5 @@
 {
-  "name": "@libra2org/ts-sdk",
+  "name": "libra2-ts-sdk",
   "description": "Libra2 TypeScript SDK",
   "packageManager": "pnpm@8.15.1",
   "license": "Apache-2.0",

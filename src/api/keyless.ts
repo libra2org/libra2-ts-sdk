@@ -31,7 +31,7 @@ export class Keyless {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * async function runExample() {
    *     // Create a new configuration for the Aptos client
@@ -60,7 +60,7 @@ export class Keyless {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -103,7 +103,7 @@ export class Keyless {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network, EphemeralKeyPair, getPepper } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network, EphemeralKeyPair, getPepper } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);
@@ -170,7 +170,7 @@ export class Keyless {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network, deriveKeylessAccount } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network, deriveKeylessAccount } from "libra2-ts-sdk";
    *
    * const config = new AptosConfig({ network: Network.TESTNET });
    * const aptos = new Aptos(config);

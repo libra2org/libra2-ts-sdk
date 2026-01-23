@@ -2,7 +2,7 @@
 // Copyright © Libra2 Research
 // SPDX-License-Identifier: Apache-2.0
 
-import { AccountAddressInput, Network } from "@libra2org/ts-sdk";
+import { AccountAddressInput, Network } from "libra2-ts-sdk";
 
 /**
  * The global cache Map shared across all functions.  Must keep care to ensure that the

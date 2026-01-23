@@ -11,7 +11,7 @@ import {
   InputGenerateTransactionOptions,
   LedgerVersionArg,
   SimpleTransaction,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 import { TwistedEd25519PublicKey, TwistedEd25519PrivateKey, ConfidentialNormalization } from "../crypto";
 import { clearBalanceCache, clearEncryptionKeyCache, getEncryptionKeyCacheKey, setCache } from "../utils/memoize";
 import {

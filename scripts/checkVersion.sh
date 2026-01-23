@@ -15,7 +15,7 @@ fi;
 # Check that the landing page on docs has the version
 echo "Checking docs main landing";
 DOCS_FILE='docs/index.md';
-DOC_LANDING=$(sed -n "/ts-sdk-$npm_package_version/p" $DOCS_FILE);
+DOC_LANDING=$(sed -n "libra2-ts-sdk-$npm_package_version/p" $DOCS_FILE);
 
 
 if [ "$DOC_LANDING" = "" ]; then
@@ -23,7 +23,7 @@ if [ "$DOC_LANDING" = "" ]; then
   exit 1;
 fi
 
-DOC_FOLDER="docs/@libra2org/ts-sdk-$npm_package_version"
+DOC_FOLDER="docs/libra2-ts-sdk-$npm_package_version"
 
 echo "Checking docs folder $DOC_FOLDER"
 if [ ! -d "$DOC_FOLDER" ]; then

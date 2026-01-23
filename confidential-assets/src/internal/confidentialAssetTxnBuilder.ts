@@ -10,7 +10,7 @@ import {
   InputGenerateTransactionOptions,
   LedgerVersionArg,
   SimpleTransaction,
-} from "@libra2org/ts-sdk";
+} from "libra2-ts-sdk";
 import { concatBytes } from "@noble/hashes/utils";
 import {
   TwistedElGamal,

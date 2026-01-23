@@ -1,4 +1,4 @@
-import { Account } from "@libra2org/ts-sdk";
+import { Account } from "libra2-ts-sdk";
 import {
   aptos,
   confidentialAsset,

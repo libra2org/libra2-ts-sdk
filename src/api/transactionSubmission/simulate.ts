@@ -26,7 +26,7 @@ export class Simulate {
    *
    * @example
    * ```typescript
-   * import { Aptos, AptosConfig, Network } from "@libra2org/ts-sdk";
+   * import { Aptos, AptosConfig, Network } from "libra2-ts-sdk";
    *
    * async function runExample() {
    *     // Create a configuration for the Aptos client
@@ -62,7 +62,7 @@ export class Simulate {
    *     Aptos,
    *     AptosConfig,
    *     Network,
-   * } from "@libra2org/ts-sdk";
+   * } from "libra2-ts-sdk";
    *
    * async function example() {
    *     let sender = Account.generate();
@@ -131,7 +131,7 @@ export class Simulate {
    *     Aptos,
    *     AptosConfig,
    *     Network,
-   * } from "@libra2org/ts-sdk";
+   * } from "libra2-ts-sdk";
    *
    * async function example() {
    *     let sender1 = Account.generate();
