@@ -2,11 +2,21 @@
 // Copyright © Libra2 Research
 // SPDX-License-Identifier: Apache-2.0
 
-import { Account, Ed25519PrivateKey, generateSigningMessageForTransaction } from "../../src";
-import { getAptosClient } from "../e2e/helper";
+import {
+  Account,
+  Aptos,
+  AptosConfig,
+  Network,
+  parseTypeTag,
+  Ed25519PrivateKey,
+  generateSigningMessageForTransaction,
+} from "../../src";
 import { ed25519 } from "./helper";
 
-const { aptos } = getAptosClient();
+// These historical byte vectors encode the legacy transfer ABI and local chain 4.
+// Keep their inputs fixed across node releases and ambient network settings.
+const aptos = new Aptos(new AptosConfig({ network: Network.LOCAL }));
+const abi = { signers: 1, typeParameters: [], parameters: [parseTypeTag("address"), parseTypeTag("u64")] };
 const TRANSFER_AMOUNT = 100;
 
 describe("generateSigningMessage ", () => {
@@ -19,10 +29,13 @@ describe("generateSigningMessage ", () => {
       sender: alice.accountAddress,
       data: {
         function: "0x1::aptos_account::transfer",
+        abi,
         functionArguments: [alice.accountAddress, TRANSFER_AMOUNT],
       },
       options: {
         accountSequenceNumber: 1,
+        gasUnitPrice: 100,
+        maxGasAmount: 200000,
         expireTimestamp: 100,
       },
     });
@@ -47,10 +60,13 @@ describe("generateSigningMessage ", () => {
       withFeePayer: true,
       data: {
         function: "0x1::aptos_account::transfer",
+        abi,
         functionArguments: [alice.accountAddress, TRANSFER_AMOUNT],
       },
       options: {
         accountSequenceNumber: 1,
+        gasUnitPrice: 100,
+        maxGasAmount: 200000,
         expireTimestamp: 100,
       },
     });
