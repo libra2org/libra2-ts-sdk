@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// ALink 0.5 and 0.6 AgentExchange profile. Node 22, no dependency on the Python or Rust codecs.
+// ALink 0.5, 0.6 and 0.7 AgentExchange profile. Node 22, no dependency on the Python or Rust codecs.
 import { createServer, connect, type TLSSocket } from "node:tls";
 import { X509Certificate, createHash, createPublicKey, createPrivateKey, sign, verify, randomBytes } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 const [, , path, port, peer] = process.argv;
 const read = (file: string) => readFileSync(path + "/" + file);
 const { actor, domain, peers, alink: version = "0.5.0" } = JSON.parse(read("config.json").toString());
-assert(version === "0.5.0" || version === "0.6.0", "unsupported ALink profile");
+assert(version === "0.5.0" || version === "0.6.0" || version === "0.7.0", "unsupported ALink profile");
 const now = () => Math.floor(Date.now() / 1000);
 const hash = (data: Buffer | string) => createHash("sha256").update(data).digest("hex");
 function canonical(v: any, d = 0): string {
